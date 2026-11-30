@@ -1,3 +1,5 @@
+![Deep magenta document page icon with a folded corner and a heart outline holding a small amber heart on a pale pink background](assets/intro.svg)
+
 # TouchedByAnAgent community files
 
 This repository holds the organization profile (shown on the organization page) and the default community health files for the `TouchedByAnAgent` organization. The organization is stewarded by Complete Tech LLC.
